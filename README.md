@@ -4,7 +4,7 @@ A dark-themed React Native (Expo) list app that shows a collection of video game
 
 Built for **C346 Mobile App Development - Week 5, Exercise 4** (FlatList & SectionList).
 
-<img width="684" height="1599" alt="image" src="https://github.com/user-attachments/assets/87405ae8-7720-44f5-a378-d86924b125cc" />
+<img width="540" height="1170" alt="image" src="https://github.com/user-attachments/assets/87405ae8-7720-44f5-a378-d86924b125cc" />
 
 
 
